@@ -1,0 +1,203 @@
+@import './main.css';
+
+/* Introduction */
+section.introduction .badges,
+section.introduction .charts,
+section.introduction .informations {
+    margin-top: var(--measure-2000);
+}
+
+section.introduction .badges .list,
+section.introduction .charts .list,
+section.introduction .charts .item,
+section.introduction .informations .list,
+section.introduction .informations .list .item,
+section.content ul li,
+section.content .quote .list {
+    display: flex;
+}
+
+section.introduction .informations .list .item,
+section.introduction .charts .list,
+section.introduction .charts .item,
+section.content ul.withIcon li,
+section.content .quote .list {
+    flex-direction: column;
+}
+
+section.introduction .badges .list {
+    gap: var(--measure-0500);
+}
+
+section.introduction .text {
+    margin-top: var(--measure-1000);
+}
+
+section.introduction .charts .list {
+    gap: var(--measure-0500);
+}
+
+section.introduction .charts .item {
+    padding: var(--measure-0500) var(--measure-1000);
+}
+
+section.introduction .charts .item.mobileAndTablet {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background: transparent;
+    padding: 0;
+}
+
+section.introduction .charts .item.mobileAndTablet .text {
+    margin: var(--measure-0500) 0 var(--measure-0500) var(--measure-0500);
+}
+
+section.introduction .charts .item.desktop {
+    display: none;
+}
+
+section.introduction .informations .list {
+    justify-content: space-between;
+    margin-bottom: var(--measure-1000);
+}
+
+section.introduction .charts .item p,
+section.content ul li p {
+    line-height: var(--lineHeight-small);
+}
+
+/* Content */
+section.content ul li {
+    gap: var(--measure-0500);
+    margin-bottom: var(--measure-1000);
+}
+
+section.content ul.withIcon li {
+    margin-bottom: var(--measure-1500);
+}
+
+section.content ul li:last-child {
+    margin-bottom: 0;
+}
+
+section.content ul.simple li img {
+    margin-top: var(--measure-0060);
+    width: var(--measure-1000);
+    height: var(--measure-1000);
+}
+
+section.content ul.withIcon li .iconContainer {
+    display: block;
+}
+
+section.content ul.withIcon li .iconContainer span {
+    width: var(--measure-2500);
+    height: var(--measure-2500);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--borderRadius-small);
+}
+
+section.content .quote .list {
+    align-items: center;
+}
+
+section.content .quote .list p {
+    text-align: var(--textAlignment-center);
+}
+
+section.content .quote .list img {
+    width: var(--measure-1500);
+    height: var(--measure-1500);
+}
+
+@media (min-width: 1025px) {
+    section.introduction .badges,
+    section.introduction .charts,
+    section.introduction .informations {
+        margin-top: var(--measure-3000);
+    }
+    
+    section.introduction .text {
+        margin-top: var(--measure-1500);
+    }
+    
+    section.introduction .charts .item {
+        padding: var(--measure-0750) var(--measure-1500);
+    }
+
+    section.introduction .charts .item.mobileAndTablet {
+        display: none;
+    }
+
+    section.introduction .charts .item.desktop {
+        display: block;
+    }
+
+    section.introduction .informations .list {
+        margin-bottom: 0;
+    }
+
+    section.content ul.simple li img {
+        margin-top: var(--measure-0125);
+    }
+
+    section.content ul.withIcon li {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--measure-1000);
+    }
+
+    section.content .quote .list img {
+        width: var(--measure-2000);
+        height: var(--measure-2000);
+    }
+
+    section.content ul.withIcon li .iconContainer span {
+        width: var(--measure-3000);
+        height: var(--measure-3000);
+    }
+}
+
+@media (min-width: 1400px) {
+    section.introduction .badges,
+    section.introduction .charts,
+    section.introduction .informations {
+        margin-top: var(--measure-4000);
+    }
+
+    section.introduction .badges .list {
+        gap: var(--measure-1000);
+    }
+    
+    section.introduction .text {
+        margin-top: var(--measure-2000);
+    }
+    
+    section.introduction .charts .list {
+        gap: var(--measure-1000);
+    }
+    
+    section.introduction .charts .item {
+        padding: var(--measure-1000) var(--measure-2000);
+    }
+
+    section.introduction .informations .list {
+        margin-bottom: var(--measure-1500);
+    }
+    
+    section.content ul.simple li img {
+        margin-top: var(--measure-0250);
+    }
+
+    section.content ul.withIcon li {
+        gap: var(--measure-1500);
+    }
+
+    section.content .quote .list img {
+        width: var(--measure-2500);
+        height: var(--measure-2500);
+    }
+}

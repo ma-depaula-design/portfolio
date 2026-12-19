@@ -1,4 +1,4 @@
-@import '../main.css';
+@import './main.css';
 
 section.content.cases {
     margin-top: var(--measure-1500);

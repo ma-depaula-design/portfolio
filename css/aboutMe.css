@@ -1,4 +1,4 @@
-@import '../main.css';
+@import './main.css';
 
 section.introduction .text {
     margin: var(--measure-2000) 0;
