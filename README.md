@@ -1,4 +1,4 @@
-# Portfólio — Mateus Santos
+# Portfólio — Ma de Paula
 
 Site estático (HTML, CSS e JS puros), sem build. Todos os caminhos são relativos, então funciona em qualquer domínio ou no GitHub Pages.
 
