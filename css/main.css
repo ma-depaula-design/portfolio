@@ -1,0 +1,149 @@
+@import './grid.css';
+@import './reset.css';
+@import './tokens.css';
+@import './components.css';
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('../fonts/satoshi.ttf') format('truetype');
+}
+
+html {
+    font-size: 16px;
+    font-family: var(--fontFamily-standard);
+    background: var(--color-neutral-02);
+    width: 100%;
+    max-width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+}
+
+/* Components colors settings */
+button.red,
+button.blue,
+a.button.red,
+a.button.blue,
+.marker.red,
+.marker.blue,
+.badge.red p,
+.badge.red .icon,
+.badge.blue p,
+.badge.blue .icon,
+section.introduction .charts .item.red h2,
+section.introduction .charts .item.red p,
+section.introduction .charts .item.blue h2,
+section.introduction .charts .item.blue p,
+section.content ul.withIcon li span.blue .icon,
+section.content ul.withIcon li span.red .icon {
+    color: var(--color-neutral-02);
+}
+
+button.green,
+button.yellow,
+a.button.green,
+a.button.yellow,
+.marker.green,
+.marker.yellow,
+.badge.green p,
+.badge.green .icon,
+.badge.yellow p,
+.badge.yellow .icon,
+section.introduction .charts .item.green h2,
+section.introduction .charts .item.green p,
+section.introduction .charts .item.yellow h2,
+section.introduction .charts .item.yellow p,
+section.content ul.withIcon li span.green .icon,
+section.content ul.withIcon li span.yellow .icon {
+    color: var(--color-neutral-06);
+}
+
+a.button.red,
+button.red,
+.marker.red,
+.badge.red,
+section.introduction .charts .item.red,
+section.content ul.withIcon li span.red {
+    background-color: var(--color-tone-red);
+}
+
+a.button.green,
+button.green,
+.marker.green,
+.badge.green,
+section.introduction .charts .item.green,
+section.content ul.withIcon li span.green {
+    background-color: var(--color-tone-green);
+}
+
+a.button.yellow,
+button.yellow,
+.marker.yellow,
+.badge.yellow,
+section.introduction .charts .item.yellow,
+section.content ul.withIcon li span.yellow {
+    background-color: var(--color-tone-yellow);
+}
+
+a.button.blue,
+button.blue,
+.marker.blue,
+.badge.blue,
+section.introduction .charts .item.blue,
+section.content ul.withIcon li span.blue {
+    background-color: var(--color-tone-blue);
+}
+
+/* Sections */
+section.content {
+    margin-top: var(--measure-4000);
+}
+
+section.content .title .component {
+    width: fit-content;
+}
+
+section.content .title {
+    margin-bottom: var(--measure-1000);
+}
+
+section.content .subContent {
+    margin-top: var(--measure-2000);
+}
+
+section.content .subContent.first {
+    margin-top: var(--measure-1000);
+}
+
+@media (min-width: 1025px) {
+    section.content {
+        margin-top: var(--measure-6000);
+    }
+
+    section.content .title {
+        margin-bottom: var(--measure-2000);
+    }
+
+    section.content .subContent {
+        margin-top: var(--measure-4000);
+    }
+
+    section.content .subContent.first {
+        margin-top: var(--measure-2000);
+    }
+}
+
+@media (min-width: 1400px) {
+    section.content {
+        margin-top: var(--measure-8000);
+    }
+
+    section.content .subContent {
+        margin-top: var(--measure-6000);
+    }
+}

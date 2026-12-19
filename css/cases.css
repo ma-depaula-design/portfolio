@@ -1,0 +1,17 @@
+@import '../main.css';
+
+section.content.cases {
+    margin-top: var(--measure-1500);
+}
+
+@media (min-width: 1025px) {
+    section.content.cases {
+        margin-top: var(--measure-2000);
+    }
+}
+
+@media (min-width: 1400px) {
+    section.content.cases {
+        margin-top: var(--measure-3000);
+    }
+}

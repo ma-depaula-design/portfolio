@@ -1,0 +1,226 @@
+@import './tokens.css';
+
+.container {
+    width: 100%;
+    padding: 0 var(--grid-margin);
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: calc(var(--grid-gutter) / -2);
+    margin-right: calc(var(--grid-gutter) / -2);
+}
+
+[class*="col-"] {
+    position: relative;
+    width: 100%;
+    padding-left: calc(var(--grid-gutter) / 2);
+    padding-right: calc(var(--grid-gutter) / 2);
+}
+
+html {
+    font-size: 10px;
+}
+
+/* Colunas base para mobile (xs) */
+.col-xs-1 { flex: 0 0 16.666667%; max-width: 16.666667%; }
+.col-xs-2 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+.col-xs-3 { flex: 0 0 50%; max-width: 50%; }
+.col-xs-4 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+.col-xs-5 { flex: 0 0 83.333333%; max-width: 83.333333%; }
+.col-xs-6 { flex: 0 0 100%; max-width: 100%; }
+
+.col-xs { flex: 1 0 0%; }
+
+/* Offsets para mobile */
+.offset-xs-0 { margin-left: 0; }
+.offset-xs-1 { margin-left: 16.666667%; }
+.offset-xs-2 { margin-left: 33.333333%; }
+.offset-xs-3 { margin-left: 50%; }
+.offset-xs-4 { margin-left: 66.666667%; }
+.offset-xs-5 { margin-left: 83.333333%; }
+
+/* Small devices (landscape phones, 449px and up) */
+@media (min-width: 449px) {
+    :root {
+        --grid-margin: var(--measure-1500);
+        --grid-gutter: var(--measure-0750);
+    }
+    
+    html {
+        font-size: 12px;
+    }
+
+    .col-sm-1 { flex: 0 0 16.666667%; max-width: 16.666667%; }
+    .col-sm-2 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+    .col-sm-3 { flex: 0 0 50%; max-width: 50%; }
+    .col-sm-4 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+    .col-sm-5 { flex: 0 0 83.333333%; max-width: 83.333333%; }
+    .col-sm-6 { flex: 0 0 100%; max-width: 100%; }
+
+    .col-sm { flex: 1 0 0%; }
+
+    .offset-sm-0 { margin-left: 0; }
+    .offset-sm-1 { margin-left: 16.666667%; }
+    .offset-sm-2 { margin-left: 33.333333%; }
+    .offset-sm-3 { margin-left: 50%; }
+    .offset-sm-4 { margin-left: 66.666667%; }
+    .offset-sm-5 { margin-left: 83.333333%; }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    :root {
+        --grid-margin: var(--measure-2000);
+        --grid-gutter: var(--measure-1000);
+    }
+    
+    html {
+        font-size: 14px;
+    }
+
+    .col-md-1 { flex: 0 0 8.333333%; max-width: 8.333333%; }
+    .col-md-2 { flex: 0 0 16.666667%; max-width: 16.666667%; }
+    .col-md-3 { flex: 0 0 25%; max-width: 25%; }
+    .col-md-4 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+    .col-md-5 { flex: 0 0 41.666667%; max-width: 41.666667%; }
+    .col-md-6 { flex: 0 0 50%; max-width: 50%; }
+    .col-md-7 { flex: 0 0 58.333333%; max-width: 58.333333%; }
+    .col-md-8 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+    .col-md-9 { flex: 0 0 75%; max-width: 75%; }
+    .col-md-10 { flex: 0 0 83.333333%; max-width: 83.333333%; }
+    .col-md-11 { flex: 0 0 91.666667%; max-width: 91.666667%; }
+    .col-md-12 { flex: 0 0 100%; max-width: 100%; }
+
+    .col-md { flex: 1 0 0%; }
+
+    .offset-md-1 { margin-left: 8.333333%; }
+    .offset-md-2 { margin-left: 16.666667%; }
+    .offset-md-3 { margin-left: 25%; }
+    .offset-md-4 { margin-left: 33.333333%; }
+    .offset-md-5 { margin-left: 41.666667%; }
+    .offset-md-6 { margin-left: 50%; }
+    .offset-md-7 { margin-left: 58.333333%; }
+    .offset-md-8 { margin-left: 66.666667%; }
+    .offset-md-9 { margin-left: 75%; }
+    .offset-md-10 { margin-left: 83.333333%; }
+    .offset-md-11 { margin-left: 91.666667%; }
+}
+
+/* Large devices (desktops, 1025px and up) */
+@media (min-width: 1025px) {
+    :root {
+        --grid-margin: var(--measure-2500);
+        --grid-gutter: var(--measure-1250);
+    }
+    
+    html {
+        font-size: 16px;
+    }
+
+    .col-lg-1 { flex: 0 0 8.333333%; max-width: 8.333333%; }
+    .col-lg-2 { flex: 0 0 16.666667%; max-width: 16.666667%; }
+    .col-lg-3 { flex: 0 0 25%; max-width: 25%; }
+    .col-lg-4 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+    .col-lg-5 { flex: 0 0 41.666667%; max-width: 41.666667%; }
+    .col-lg-6 { flex: 0 0 50%; max-width: 50%; }
+    .col-lg-7 { flex: 0 0 58.333333%; max-width: 58.333333%; }
+    .col-lg-8 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+    .col-lg-9 { flex: 0 0 75%; max-width: 75%; }
+    .col-lg-10 { flex: 0 0 83.333333%; max-width: 83.333333%; }
+    .col-lg-11 { flex: 0 0 91.666667%; max-width: 91.666667%; }
+    .col-lg-12 { flex: 0 0 100%; max-width: 100%; }
+
+    .col-lg { flex: 1 0 0%; }
+
+    .offset-lg-1 { margin-left: 8.333333%; }
+    .offset-lg-2 { margin-left: 16.666667%; }
+    .offset-lg-3 { margin-left: 25%; }
+    .offset-lg-4 { margin-left: 33.333333%; }
+    .offset-lg-5 { margin-left: 41.666667%; }
+    .offset-lg-6 { margin-left: 50%; }
+    .offset-lg-7 { margin-left: 58.333333%; }
+    .offset-lg-8 { margin-left: 66.666667%; }
+    .offset-lg-9 { margin-left: 75%; }
+    .offset-lg-10 { margin-left: 83.333333%; }
+    .offset-lg-11 { margin-left: 91.666667%; }
+}
+
+/* Extra large devices (large desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    :root {
+        --grid-margin: var(--measure-3000);
+        --grid-gutter: var(--measure-1500);
+    }
+    
+    html {
+        font-size: 18px;
+    }
+
+    .col-xl-1 { flex: 0 0 8.333333%; max-width: 8.333333%; }
+    .col-xl-2 { flex: 0 0 16.666667%; max-width: 16.666667%; }
+    .col-xl-3 { flex: 0 0 25%; max-width: 25%; }
+    .col-xl-4 { flex: 0 0 33.333333%; max-width: 33.333333%; }
+    .col-xl-5 { flex: 0 0 41.666667%; max-width: 41.666667%; }
+    .col-xl-6 { flex: 0 0 50%; max-width: 50%; }
+    .col-xl-7 { flex: 0 0 58.333333%; max-width: 58.333333%; }
+    .col-xl-8 { flex: 0 0 66.666667%; max-width: 66.666667%; }
+    .col-xl-9 { flex: 0 0 75%; max-width: 75%; }
+    .col-xl-10 { flex: 0 0 83.333333%; max-width: 83.333333%; }
+    .col-xl-11 { flex: 0 0 91.666667%; max-width: 91.666667%; }
+    .col-xl-12 { flex: 0 0 100%; max-width: 100%; }
+
+    .col-xl { flex: 1 0 0%; }
+
+    .offset-xl-1 { margin-left: 8.333333%; }
+    .offset-xl-2 { margin-left: 16.666667%; }
+    .offset-xl-3 { margin-left: 25%; }
+    .offset-xl-4 { margin-left: 33.333333%; }
+    .offset-xl-5 { margin-left: 41.666667%; }
+    .offset-xl-6 { margin-left: 50%; }
+    .offset-xl-7 { margin-left: 58.333333%; }
+    .offset-xl-8 { margin-left: 66.666667%; }
+    .offset-xl-9 { margin-left: 75%; }
+    .offset-xl-10 { margin-left: 83.333333%; }
+    .offset-xl-11 { margin-left: 91.666667%; }
+
+}
+
+/* Funil: cada classe esconde apenas no seu breakpoint específico */
+/* Funciona mesmo quando múltiplas classes são aplicadas juntas */
+
+/* Esconde em xs (0-448px), mostra a partir de sm (449px+) */
+@media (max-width: 448px) {
+    .hide-xs {
+        display: none;
+    }
+}
+
+/* Esconde em sm (449-767px) */
+@media (min-width: 449px) and (max-width: 767px) {
+    .hide-sm {
+        display: none;
+    }
+}
+
+/* Esconde em md (768-1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .hide-md {
+        display: none;
+    }
+}
+
+/* Esconde em lg (1025-1399px) */
+@media (min-width: 1025px) and (max-width: 1399px) {
+    .hide-lg {
+        display: none;
+    }
+}
+
+/* Esconde em xl (1400px+) */
+@media (min-width: 1400px) {
+    .hide-xl {
+        display: none;
+    }
+}

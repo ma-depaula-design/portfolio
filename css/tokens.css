@@ -1,0 +1,102 @@
+:root {
+    /* Colors */
+    --color-tone-purple: #8A38F5;
+    --color-tone-red: #EC1C22;
+    --color-tone-green: #BDFD66;
+    --color-tone-yellow: #FFED00;
+    --color-tone-blue: #014DBF;
+
+    --color-neutral-01: #ffffff;
+    --color-neutral-02: #F8F8FA;
+    --color-neutral-03: #F3F3F3;
+    --color-neutral-04: #E9E9EF;
+    --color-neutral-05: #4A4957;
+    --color-neutral-06: #1A1A1A;
+    --color-neutral-07: #000000;
+
+    /* Font Sizes */
+    --fontSize-micro: var(--measure-0850);
+    --fontSize-xSmall: var(--measure-1000);
+    --fontSize-small: var(--measure-1125);
+    --fontSize-medium: var(--measure-1250);
+    --fontSize-large: var(--measure-1500);
+    --fontSize-xLarge: var(--measure-2000);
+    --fontSize-huge: var(--measure-3000);
+
+    /* Font Weights */
+    --fontWeight-regular: 400;
+    --fontWeight-medium: 500;
+
+    /* Font Family */
+    --fontFamily-standard: 'Satoshi', sans-serif;
+    --fontFamily-icon: 'Material Symbols Rounded';
+
+    /* Line Heights */
+    --lineHeight-micro: 100%;
+    --lineHeight-small: 120%;
+    --lineHeight-large: 150%;
+
+    /* Text Decoration */
+    --textDecoration-none: none;
+    --textDecoration-underline: underline;
+
+    /* Text Alignment */
+    --textAlignment-left: left;
+    --textAlignment-center: center;
+    --textAlignment-right: right;
+
+    /* Letter spacing */
+    --letterSpacing-normal: 0;
+
+    /* Border Radius */
+    --borderRadius-small: var(--measure-0500);
+    --borderRadius-medium: var(--measure-3000);
+    --borderRadius-large: var(--measure-3500);
+    --borderRadius-circular: 100%;
+
+    /* Border Width */
+    --borderWidth-small: var(--measure-0060);
+    --borderWidth-medium: var(--measure-0125);
+    --borderWidth-large: var(--measure-0250);
+
+    /* Opacity */
+    --opacity-none: 0%;
+    --opacity-medium: 64%;
+    --opacity-maximum: 80%;
+    --opacity-full: var(--measure-full);
+
+    /* Scale */
+    --scale-pressed: scale(0.88);
+    --scale-full: scale(1);
+
+    /* Grid */
+    --grid-margin: var(--measure-1500);
+    --grid-gutter: var(--measure-1000);
+
+    /* Measures */
+    --measure-0060: 0.0625rem;
+    --measure-0125: 0.125rem;
+    --measure-0250: 0.25rem;
+    --measure-0375: 0.375rem;
+    --measure-0500: 0.5rem;
+    --measure-0750: 0.75rem;
+    --measure-0850: 0.85rem;
+    --measure-1000: 1rem;
+    --measure-1125: 1.125rem;
+    --measure-1250: 1.25rem;
+    --measure-1500: 1.5rem;
+    --measure-2000: 2rem;
+    --measure-2500: 2.5rem;
+    --measure-2750: 2.75rem;
+    --measure-3000: 3rem;
+    --measure-3500: 3.5rem;
+    --measure-4000: 4rem;
+    --measure-4500: 4.5rem;
+    --measure-5000: 5rem;
+    --measure-6000: 6rem;
+    --measure-6500: 6.5rem;
+    --measure-7000: 7rem;
+    --measure-7500: 7.5rem;
+    --measure-8000: 8rem;
+    --measure-full: 100%;
+}
